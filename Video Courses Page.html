@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI/ML Video Courses</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #fff;
+      padding: 40px 15px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      opacity: 0.85;
+      margin-bottom: 40px;
+    }
+
+    .section {
+      margin-bottom: 45px;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+      color: #00d2ff;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .video-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      transition: 0.3s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-8px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+    }
+
+    .video-info {
+      padding: 15px;
+    }
+
+    .video-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .video-info p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 0;
+      padding: 12px 28px;
+      background: linear-gradient(to right, #ff512f, #f09819);
+      border: none;
+      border-radius: 12px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .back-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(255, 152, 25, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>▶️ AI / ML Video Courses</h1>
+    <p class="subtitle">Learn AI & Machine Learning from the best YouTube resources</p>
+
+    <!-- Beginner -->
+    <div class="section">
+      <h2>Beginner Level</h2>
+      <div class="videos">
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/rfscVS0vtbw" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>Python for Beginners</h3>
+            <p>Learn Python from scratch (FreeCodeCamp)</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/GwIo3gDZCVQ" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>Math for Machine Learning</h3>
+            <p>Linear Algebra & Calculus basics</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Intermediate -->
+    <div class="section">
+      <h2>Intermediate Level</h2>
+      <div class="videos">
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/7eh4d6sabA0" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>Machine Learning Full Course</h3>
+            <p>Complete ML using Python</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/ua-CiDNNj30" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>Data Science Projects</h3>
+            <p>Hands-on ML & Data Science</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Advanced -->
+    <div class="section">
+      <h2>Advanced Level</h2>
+      <div class="videos">
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/aircAruvnKk" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>Deep Learning</h3>
+            <p>Neural Networks explained</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/fOvTtapxa9c" allowfullscreen></iframe>
+          <div class="video-info">
+            <h3>NLP & Transformers</h3>
+            <p>Large Language Models basics</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back to Welcome</button>
+  </div>
+
+  <script>
+    function goBack() {
+      window.location.href = 'welcomepage.html';
+    }
+  </script>
+
+</body>
+</html>

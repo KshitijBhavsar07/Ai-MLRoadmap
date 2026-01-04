@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI/ML Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 320px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      margin: 15px 0;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00d2ff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #00b4db;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>AI / ML Learning Hub</h2>
+    <p>Enter your name to start</p>
+
+    <input type="text" id="username" placeholder="Your name">
+    <button onclick="start()">Start Learning</button>
+  </div>
+
+  <script>
+    function start() {
+      const name = document.getElementById("username").value.trim();
+
+      if (name === "") {
+        alert("Please enter your name");
+        return;
+      }
+
+      localStorage.setItem("ai_ml_username", name);
+
+      // VERY IMPORTANT: exact file name
+      window.location.href = "welcomepage.html";
+    }
+  </script>
+
+</body>
+</html>
